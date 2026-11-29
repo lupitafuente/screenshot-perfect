@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep event data and pure guest utilities in a browser-safe domain module; hydrate and persist localStorage only after mounting to preserve SSR consistency.
+- Render the event workspace at the index route and use accessible dialogs for event, guest and confirmation actions.
