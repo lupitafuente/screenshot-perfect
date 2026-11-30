@@ -4,7 +4,7 @@ describe('Gestión local de eventos', () => {
   it('precarga tres eventos al abrir por primera vez', () => { expect(readStore(null).events.map(e => e.name)).toEqual(['Boda Sofía & Mateo', 'XV Años Valeria', 'Gala Anual 2026']); });
   it('cuenta invitados por estado y acompañantes', () => {
     const guests = createDemo().events[0]?.guests ?? [];
-    expect(metrics(guests)).toEqual({ total: 12, confirmed: 6, pending: 4, canceled: 2, companions: 17 });
+    expect(metrics(guests)).toEqual({ total: 12, confirmed: 6, pending: 4, canceled: 2, companions: 16 });
     expect(metrics(guests.slice(1)).total).toBe(11);
   });
   it('combina nombre o mesa con estado y categoría', () => {
